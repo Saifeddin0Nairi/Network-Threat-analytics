@@ -1,0 +1,59 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.Python
+*.egg-info/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Runtime artifacts (notebook-generated) ---
+# unsw_nb15_sample.csv is created by the notebook at runtime — do not commit
+unsw_nb15_sample.csv
+**/unsw_nb15_sample.csv
+
+# --- Datasets too large for Git ---
+# (UNSW_NB15_training-set.csv at 15MB is committed — fits well under GitHub's 100MB limit)
+*.parquet
+*.zip
+
+# --- Secrets & credentials (cybersec hygiene) ---
+.env
+.env.*
+*.key
+*.pem
+*.crt
+secrets/
+credentials.json
+config.local.*
+
+# --- Colab / personal paths ---
+drive/
+sample_data/
+
+# --- Outputs (optional — uncomment if notebooks are heavy) ---
+# *.ipynb       # don't ignore notebooks
+# outputs/
+# *.html        # Plotly HTML exports
+
+# --- Course materials (don't ship assignment briefs publicly) ---
+*assignment*.pdf
+docs/
+TP_*.pdf
+tp*.pdf
+
+# --- OS ---
+Thumbs.db
+desktop.ini
