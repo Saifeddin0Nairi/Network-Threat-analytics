@@ -60,7 +60,7 @@ Notebooks are also Colab-ready.
 **Saif Eddin Nairi** — Cybersecurity Engineering (4th year) · Research Master's, PhD-track.
 Interested in: detection engineering, threat hunting, ML for security, network forensics.
 
-📫 [LinkedIn](https://linkedin.com/in/<your-handle>) · 📧 <your-email>
+📫 [LinkedIn](https://linkedin.com/in/saif-eddin-nairi-407a06264/?skipRedirect=true) · 📧 saifeddinnairi@gamil.com
 
 ## 📝 License
 
